@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SistemaPos.API.Clientes</name>
+    </assembly>
+    <members>
+        <member name="M:SistemaPos.API.Clientes.Controllers.ClientesController.Consultar(System.String,System.String)">
+            <summary>
+            Metodo para consultar una lista de clientes segun filtros de busqueda.
+            </summary>
+            <param name="NombreCliente"></param>
+            <param name="NumeroIdentificacionfiltro"></param>
+            <returns></returns>
+            
+        </member>
+        <member name="M:SistemaPos.API.Clientes.Controllers.ClientesController.Insertar(SistemaPos.DTO.ClienteDTO)">
+            <summary>
+            Metodo para guardar o modificar un cliente
+            </summary>
+            <param name="cliente"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SistemaPos.API.Clientes.Controllers.ClientesController.Eliminar(System.Int32)">
+            <summary>
+            Metodo para eliminar un cliente
+            </summary>
+            <param name="cliente"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,6 @@
+E:\Repositorios\SistemaPOS\SistemasPos.Pruebas\bin\Debug\net8.0\CoverletSourceRootsMapping_SistemaPos.Pruebas
+E:\Repositorios\SistemaPOS\SistemasPos.Pruebas\obj\Debug\net8.0\SistemaPos.Pruebas.csproj.AssemblyReference.cache
+E:\Repositorios\SistemaPOS\SistemasPos.Pruebas\obj\Debug\net8.0\SistemaPos.Pruebas.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repositorios\SistemaPOS\SistemasPos.Pruebas\obj\Debug\net8.0\SistemaPos.Pruebas.AssemblyInfoInputs.cache
+E:\Repositorios\SistemaPOS\SistemasPos.Pruebas\obj\Debug\net8.0\SistemaPos.Pruebas.AssemblyInfo.cs
+E:\Repositorios\SistemaPOS\SistemasPos.Pruebas\obj\Debug\net8.0\SistemaPos.Pruebas.csproj.CoreCompileInputs.cache
