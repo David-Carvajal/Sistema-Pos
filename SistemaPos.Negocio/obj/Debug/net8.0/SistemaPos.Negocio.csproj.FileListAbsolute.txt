@@ -1,0 +1,57 @@
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.csproj.AssemblyReference.cache
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.AssemblyInfoInputs.cache
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.AssemblyInfo.cs
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.csproj.CoreCompileInputs.cache
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.deps.json
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.dll
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.pdb
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.ConexionBaseDatos.dll
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Entidades.dll
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Repositorios.dll
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Repositorios.pdb
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.ConexionBaseDatos.pdb
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Entidades.pdb
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaP.8E522876.Up2Date
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.dll
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\refint\SistemaPos.Negocio.dll
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.pdb
+E:\Repositorios\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\ref\SistemaPos.Negocio.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.deps.json
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.ConexionBaseDatos.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Entidades.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Repositorios.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Repositorios.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.ConexionBaseDatos.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Entidades.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.csproj.AssemblyReference.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.GeneratedMSBuildEditorConfig.editorconfig
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.AssemblyInfoInputs.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.AssemblyInfo.cs
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.csproj.CoreCompileInputs.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaP.8E522876.Up2Date
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\refint\SistemaPos.Negocio.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\ref\SistemaPos.Negocio.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.deps.json
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Negocio.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.ConexionBaseDatos.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Entidades.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Repositorios.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Repositorios.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.ConexionBaseDatos.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\bin\Debug\net8.0\SistemaPos.Entidades.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.csproj.AssemblyReference.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.GeneratedMSBuildEditorConfig.editorconfig
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.AssemblyInfoInputs.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.AssemblyInfo.cs
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.csproj.CoreCompileInputs.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaP.8E522876.Up2Date
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\refint\SistemaPos.Negocio.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\SistemaPos.Negocio.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPos.Negocio\obj\Debug\net8.0\ref\SistemaPos.Negocio.dll

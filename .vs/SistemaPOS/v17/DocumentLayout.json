@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A09F166D-D43A-4002-9D57-907E2487E544}|SistemaPos.Repositorios\\SistemaPos.Repositorios.csproj|e:\\programacion\\aplicacion.sistemapos_s.b\\aplicacion sistema pos\\sistemapos\\sistemapos.repositorios\\repositoriocargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09F166D-D43A-4002-9D57-907E2487E544}|SistemaPos.Repositorios\\SistemaPos.Repositorios.csproj|solutionrelative:sistemapos.repositorios\\repositoriocargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09F166D-D43A-4002-9D57-907E2487E544}|SistemaPos.Repositorios\\SistemaPos.Repositorios.csproj|e:\\programacion\\aplicacion.sistemapos_s.b\\aplicacion sistema pos\\sistemapos\\sistemapos.repositorios\\repositoriobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09F166D-D43A-4002-9D57-907E2487E544}|SistemaPos.Repositorios\\SistemaPos.Repositorios.csproj|solutionrelative:sistemapos.repositorios\\repositoriobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD091DC-85E5-4FC6-A516-D513DD2B19E8}|SistemaPOS\\SistemaPOS.csproj|e:\\programacion\\aplicacion.sistemapos_s.b\\aplicacion sistema pos\\sistemapos\\sistemapos\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD091DC-85E5-4FC6-A516-D513DD2B19E8}|SistemaPOS\\SistemaPOS.csproj|solutionrelative:sistemapos\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD091DC-85E5-4FC6-A516-D513DD2B19E8}|SistemaPOS\\SistemaPOS.csproj|E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\sistemapos\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FFD091DC-85E5-4FC6-A516-D513DD2B19E8}|SistemaPOS\\SistemaPOS.csproj|solutionrelative:sistemapos\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD091DC-85E5-4FC6-A516-D513DD2B19E8}|SistemaPOS\\SistemaPOS.csproj|E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\sistemapos\\frmcargos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FFD091DC-85E5-4FC6-A516-D513DD2B19E8}|SistemaPOS\\SistemaPOS.csproj|solutionrelative:sistemapos\\frmcargos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepositorioCargo.cs",
+              "DocumentMoniker": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPos.Repositorios\\RepositorioCargo.cs",
+              "RelativeDocumentMoniker": "SistemaPos.Repositorios\\RepositorioCargo.cs",
+              "ToolTip": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPos.Repositorios\\RepositorioCargo.cs",
+              "RelativeToolTip": "SistemaPos.Repositorios\\RepositorioCargo.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:19:07.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RepositorioBase.cs",
+              "DocumentMoniker": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPos.Repositorios\\RepositorioBase.cs",
+              "RelativeDocumentMoniker": "SistemaPos.Repositorios\\RepositorioBase.cs",
+              "ToolTip": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPos.Repositorios\\RepositorioBase.cs",
+              "RelativeToolTip": "SistemaPos.Repositorios\\RepositorioBase.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T03:58:50.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmUsuario.cs",
+              "DocumentMoniker": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPOS\\FrmUsuario.cs",
+              "RelativeDocumentMoniker": "SistemaPOS\\FrmUsuario.cs",
+              "ToolTip": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPOS\\FrmUsuario.cs",
+              "RelativeToolTip": "SistemaPOS\\FrmUsuario.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T23:23:21.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPOS\\FrmUsuario.cs",
+              "RelativeDocumentMoniker": "SistemaPOS\\FrmUsuario.cs",
+              "ToolTip": "E:\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPOS\\FrmUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPOS\\FrmUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T23:23:16.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmCargos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Programacion\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPOS\\FrmCargos.cs",
+              "RelativeDocumentMoniker": "SistemaPOS\\FrmCargos.cs",
+              "ToolTip": "E:\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPOS\\FrmCargos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Aplicacion.SistemaPos_S.B\\Aplicacion SISTEMA POS\\SistemaPOS\\SistemaPOS\\FrmCargos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T23:23:02.326Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.exe
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.deps.json
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.runtimeconfig.json
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.pdb
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Azure.Core.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Azure.Identity.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.Memory.Data.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.ConexionBaseDatos.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.ConexionBaseDatos.pdb
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.AssemblyReference.cache
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.GenerateResource.cache
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.AssemblyInfoInputs.cache
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.AssemblyInfo.cs
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.CoreCompileInputs.cache
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.Up2Date
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\refint\SistemaPOS.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.pdb
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.genruntimeconfig.cache
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\ref\SistemaPOS.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Entidades.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Entidades.pdb
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Repositorios.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Repositorios.pdb
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmCargos.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Negocio.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Negocio.pdb
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.Properties.Resources.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmFormasPago.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmTipoIdentificacion.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmProducto.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmCliente.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmUsuario.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\Interop.Microsoft.Office.Interop.Excel.dll
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.ResolveComReference.cache
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmConsultaFactura.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmFacturacionVentas.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmLogin.resources
+E:\Repositorios\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmMenuPrincipal.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.AssemblyReference.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\Interop.Microsoft.Office.Interop.Excel.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.ResolveComReference.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmCargos.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmCliente.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmConsultaFactura.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmFacturacionVentas.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmFormasPago.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmLogin.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmMenuPrincipal.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmProducto.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmTipoIdentificacion.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmUsuario.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.Properties.Resources.resources
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.GenerateResource.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.GeneratedMSBuildEditorConfig.editorconfig
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.AssemblyInfoInputs.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.AssemblyInfo.cs
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.CoreCompileInputs.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\refint\SistemaPOS.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.exe
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.deps.json
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.runtimeconfig.json
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Azure.Core.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Azure.Identity.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.Memory.Data.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.ConexionBaseDatos.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Entidades.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Negocio.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Repositorios.dll
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.ConexionBaseDatos.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Entidades.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Negocio.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Repositorios.pdb
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.Up2Date
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.genruntimeconfig.cache
+E:\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\ref\SistemaPOS.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.exe
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.deps.json
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.runtimeconfig.json
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPOS.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Azure.Core.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Azure.Identity.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Identity.Client.NativeInterop.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.Memory.Data.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\msalruntime_arm64.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\msalruntime.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\msalruntime_x86.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.ConexionBaseDatos.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Entidades.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Negocio.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Repositorios.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.ConexionBaseDatos.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Entidades.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Negocio.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\bin\Debug\net8.0-windows\SistemaPos.Repositorios.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.AssemblyReference.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\Interop.Microsoft.Office.Interop.Excel.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.ResolveComReference.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmCargos.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmCliente.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmConsultaFactura.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmFacturacionVentas.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmFormasPago.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmLogin.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmMenuPrincipal.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmProducto.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmTipoIdentificacion.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.FrmUsuario.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.Properties.Resources.resources
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.GenerateResource.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.GeneratedMSBuildEditorConfig.editorconfig
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.AssemblyInfoInputs.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.AssemblyInfo.cs
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.CoreCompileInputs.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.csproj.Up2Date
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\refint\SistemaPOS.dll
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.pdb
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\SistemaPOS.genruntimeconfig.cache
+E:\Aplicacion.SistemaPos_S.B\Aplicacion SISTEMA POS\SistemaPOS\SistemaPOS\obj\Debug\net8.0-windows\ref\SistemaPOS.dll
